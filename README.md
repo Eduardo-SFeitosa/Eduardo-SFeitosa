@@ -1,4 +1,4 @@
-## Eduardo Santos, Desenvolvedor backend
+## Eduardo Santos, Desenvolvedor 
 
 <div style="display: inline_block"><br>
   
